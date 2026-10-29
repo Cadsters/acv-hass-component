@@ -1,5 +1,5 @@
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/integration)
-[![Github all releases](https://img.shields.io/github/downloads/Cadsters/acv-hass-component/total.svg)](https://GitHub.com/Cadsters/acv-hass-component/releases/)
+[![Acv at the Marketplace](https://img.shields.io/badge/dynamic/json?url=https://analytics.home-assistant.io/custom_integrations.json&query=$.acv.total&style=for-the-badge&label=Marketplace%20installs)](https://GitHub.com/Cadsters/acv-hass-component/)
 [![GitHub issues](https://img.shields.io/github/issues/Cadsters/acv-hass-component.svg)](https://GitHub.com/Cadsters/acv-hass-component/issues/)
 # Home Assistant acv-groep component
 Integration for bin/waste collection  by acv-groep.
