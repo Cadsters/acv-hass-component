@@ -1,7 +1,7 @@
 {
   "domain": "acv",
   "name": "ACV garbage collection sensor",
-  "version": "v0.24.2",
+  "version": "v0.24.3",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/cadsters/acv-hass-component/issues",
   "documentation": "https://github.com/cadsters/acv-hass-component/blob/master/README.md",
